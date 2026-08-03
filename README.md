@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Creslyn Gayle Javier 👋
 
-<!--
-**LovelyJavier/LovelyJavier** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Firmware & Software Quality Lead | Engineering & Data Analytics**
 
-Here are some ideas to get you started:
+Turning challenges into data-driven solutions through analytics, dashboard development, and continuous improvement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌸 **My portfolio lives here:**
+
+### 🌐 **Portfolio Website**
+
+**https://lovelyjavier.github.io/Engineering-and-Data-Analytics-Portfolio/**
+
+There you'll find my featured analytics projects, dashboards, engineering experience, technical skills, and ongoing learning journey.
+
+Thanks for stopping by! ✨
